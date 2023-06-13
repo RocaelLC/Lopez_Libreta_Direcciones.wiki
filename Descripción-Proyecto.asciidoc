@@ -1,0 +1,36 @@
+Descripción del sistema
+El programa permite al usuario agregar, eliminar, buscar y mostrar entradas en una libreta de direcciones. Utiliza archivos de texto para almacenar los datos de la libreta de direcciones y proporciona una interfaz de usuario básica a través de un menú interactivo.
+funcionamiento:
+El sistema comienza preguntando
+Elige la opción a realizar en donde se le mostraran las siguientes entradas:
+Agregar
+Eliminar contacto
+Buscar contacto
+Mostrar contacto
+salir
+Después de esto, el usuario podrá seleccionar la opción que quiera realizar.
+
+Partes que funcionan o no:
+De las partes del código solo tiene un error detectado y es el ordenamiento de forma alfabéticamente.
+
+Lista de clases
+
+Clase AddressBookApplication:
+
+Funcionalidad: Representa la aplicación principal de la libreta de direcciones.
+Descripción: Esta clase contiene la lógica principal de la aplicación. Gestiona la interacción con el usuario, muestra un menú, y permite agregar, eliminar, buscar y mostrar entradas en la libreta de direcciones.
+
+Clase AddressBook:
+
+Funcionalidad: Representa la libreta de direcciones.
+Descripción: Esta clase gestiona las entradas de la libreta de direcciones. Permite agregar, eliminar y buscar entradas, así como obtener todas las entradas y cargar/guardar los datos desde/hacia un archivo de texto.
+
+Clase AddressEntry:
+
+Funcionalidad: Representa una entrada individual en la libreta de direcciones.
+Descripción: Esta clase define los campos y métodos asociados a una entrada de la libreta de direcciones, como nombre, apellido, calle, ciudad, estado, código postal, correo electrónico y teléfono. Permite crear, acceder y modificar los datos de una entrada.
+
+Clase Menu:
+
+Funcionalidad: Representa el menú de opciones de la aplicación.
+Descripción: Esta clase se encarga de mostrar el menú al usuario y obtener su elección. Proporciona métodos para mostrar el menú, obtener la opción elegida por el usuario y manejar casos de opción inválida.
